@@ -1,0 +1,33 @@
+# ETL Pipeline Requirements
+# Production-grade tools for data processing
+
+# Core dependencies
+requests>=2.31.0          # HTTP requests (collector)
+beautifulsoup4>=4.12.0    # HTML parsing (extractor)
+lxml>=4.9.0              # XML/HTML parser backend
+
+# Text processing
+ftfy>=6.1.0              # Fix text encoding issues (cleaner)
+unidecode>=1.3.0         # Unicode normalization (cleaner)
+
+# PDF/EPUB extraction
+pdfplumber>=0.10.0       # Better than PyPDF2 (extractor)
+ebooklib>=0.18           # EPUB processing (extractor)
+
+# NLP & ML
+spacy>=3.7.0             # Production NLP (metadata)
+scikit-learn>=1.3.0      # TF-IDF, ML algorithms (metadata)
+textblob>=0.17.0         # Sentiment analysis (metadata)
+datasketch>=1.6.0        # MinHash LSH for deduplication
+
+# Encoding detection
+chardet>=5.2.0           # Auto-detect text encoding (extractor)
+
+# Already installed for main system
+sentence-transformers>=2.2.0  # Used in main RAG system
+numpy>=1.24.0                 # Math operations
+pandas>=2.0.0                 # Data analysis
+
+# Note: After installing, download spaCy model:
+#   python -m spacy download en_core_web_sm
+

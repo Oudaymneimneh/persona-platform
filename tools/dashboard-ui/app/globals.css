@@ -1,0 +1,200 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  /* ramps: primary */
+  --color-primary-100: 221 89% 96%;
+  --color-primary-300: 221 90% 78%;
+  --color-primary-500: 221 83% 53%;
+  --color-primary-700: 221 75% 40%;
+  --color-primary-900: 221 70% 23%;
+  /* ramps: neutral */
+  --color-neutral-100: 210 15% 98%;
+  --color-neutral-300: 210 16% 93%;
+  --color-neutral-500: 217 12% 65%;
+  --color-neutral-700: 215 16% 27%;
+  --color-neutral-900: 215 25% 15%;
+  /* ramps: success */
+  --color-success-100: 142 45% 92%;
+  --color-success-300: 142 55% 75%;
+  --color-success-500: 142 72% 29%;
+  --color-success-700: 142 69% 20%;
+  --color-success-900: 142 70% 14%;
+  /* ramps: warning */
+  --color-warning-100: 38 100% 95%;
+  --color-warning-300: 38 95% 75%;
+  --color-warning-500: 38 92% 50%;
+  --color-warning-700: 38 90% 40%;
+  --color-warning-900: 38 90% 25%;
+  /* ramps: danger */
+  --color-danger-100: 0 85% 95%;
+  --color-danger-300: 0 75% 75%;
+  --color-danger-500: 0 72% 51%;
+  --color-danger-700: 0 70% 40%;
+  --color-danger-900: 0 65% 25%;
+
+  /* semantics (light) */
+  --bg: 0 0% 100%;
+  --fg: 215 25% 12%;
+  --focus-ring: var(--color-primary-500);
+  --muted: var(--color-neutral-300);
+  --card: 0 0% 100%;
+  --card-foreground: 215 25% 12%;
+  --border: 214 17% 92%;
+  --ring: var(--color-primary-500);
+  --primary: var(--color-primary-500);
+  --primary-foreground: 0 0% 100%;
+  --link: var(--color-primary-700);
+
+  /* shape & spacing & shadows */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --shadow-xs: 0 1px 2px rgba(0,0,0,.06);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.1), 0 1px 2px rgba(0,0,0,.06);
+  --shadow-md: 0 4px 6px rgba(0,0,0,.1), 0 2px 4px rgba(0,0,0,.06);
+  --shadow-lg: 0 10px 15px rgba(0,0,0,.12), 0 4px 6px rgba(0,0,0,.08);
+
+  /* Sonner base */
+  --sonner-toast-background: hsl(var(--card));
+  --sonner-toast-color: hsl(var(--card-foreground));
+  --sonner-success-background: hsl(var(--color-success-500));
+  --sonner-error-background: hsl(var(--color-danger-500));
+  --sonner-warning-background: hsl(var(--color-warning-500));
+
+  /* compatibility mappings */
+  --background: var(--bg);
+  --foreground: var(--fg);
+  --popover: var(--card);
+  --popover-foreground: var(--card-foreground);
+  --secondary: var(--color-neutral-100);
+  --secondary-foreground: var(--fg);
+  --muted-foreground: var(--color-neutral-500);
+  --accent: var(--color-neutral-100);
+  --accent-foreground: var(--fg);
+  --destructive: var(--color-danger-500);
+  --input: var(--border);
+  --ring: var(--color-primary-500);
+  --sidebar: var(--color-neutral-100);
+  --sidebar-foreground: var(--fg);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--color-neutral-100);
+  --sidebar-accent-foreground: var(--fg);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+
+  /* chart color tokens (derive from ramps) */
+  --chart-1: var(--color-primary-500);
+  --chart-2: var(--color-success-500);
+  --chart-3: var(--color-warning-500);
+  --chart-4: var(--color-danger-500);
+  --chart-5: var(--color-neutral-500);
+}
+
+.dark {
+  --bg: 222 47% 7%;
+  --fg: 210 40% 96%;
+  --muted: 217 32% 17%;
+  --card: 222 47% 7%;
+  --card-foreground: 210 40% 96%;
+  --border: 217 19% 27%;
+  --ring: var(--color-primary-500);
+  --primary: var(--color-primary-500);
+  --primary-foreground: 0 0% 100%;
+  --link: var(--color-primary-300);
+
+  --background: var(--bg);
+  --foreground: var(--fg);
+  --popover: var(--card);
+  --popover-foreground: var(--card-foreground);
+  --secondary: var(--muted);
+  --secondary-foreground: var(--fg);
+  --muted-foreground: 217 18% 65%;
+  --accent: var(--muted);
+  --accent-foreground: var(--fg);
+  --destructive: var(--color-danger-500);
+  --input: var(--border);
+  --sidebar: var(--card);
+  --sidebar-foreground: var(--fg);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--muted);
+  --sidebar-accent-foreground: var(--fg);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+
+  /* chart color tokens (dark, keep semantic contrast) */
+  --chart-1: var(--color-primary-500);
+  --chart-2: var(--color-success-300);
+  --chart-3: var(--color-warning-300);
+  --chart-4: var(--color-danger-300);
+  --chart-5: var(--color-neutral-500);
+
+  /* Sonner (dark) */
+  --sonner-toast-background: hsl(var(--card));
+  --sonner-toast-color: hsl(var(--card-foreground));
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  :where(button, a, [role="button"], input, textarea, select):focus-visible {
+    outline: 2px solid hsl(var(--focus-ring));
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+  }
+}

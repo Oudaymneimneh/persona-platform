@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment variables (CRITICAL - keeps your API keys safe!)
+.env
+.env.save
+.env.local
+.env.*.local
+
+# Database files
+*.db
+*.sqlite3
+data/chroma_db/
+data/embeddings/
+*.sql.backup
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+.tox/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.bak
+archive/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js (for dashboard-ui)
+node_modules/
+.next/
+.npm/
+*.tsbuildinfo
+.pnp.*
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+
+# Build outputs
+dist/
+build/
+out/
+.vercel/
+.turbo/

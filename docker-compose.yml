@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: marcus-postgres
+    environment:
+      POSTGRES_USER: marcus
+      POSTGRES_PASSWORD: marcus_dev_2025
+      POSTGRES_DB: marcus_ai
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U marcus -d marcus_ai"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
