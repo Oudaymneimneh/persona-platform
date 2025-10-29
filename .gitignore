@@ -69,3 +69,5 @@ build/
 out/
 .vercel/
 .turbo/
+.cursor/
+*.backup
