@@ -10,6 +10,7 @@ Modules:
 """
 
 from extraction.processors.text_cleaner import TextCleaner
+from extraction.processors.context_builder import ContextBuilder
 
-__all__ = ['TextCleaner']
+__all__ = ['TextCleaner', 'ContextBuilder']
 
