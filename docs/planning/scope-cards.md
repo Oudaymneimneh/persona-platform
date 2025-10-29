@@ -652,3 +652,4 @@ Week 2 End: All scope cards complete, MVP ready for beta
 3. Team kickoff meeting
 4. Begin Sprint 1 (Week 1)
 
+

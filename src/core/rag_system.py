@@ -96,7 +96,7 @@ class RAGSystem:
             metadatas.append({
                 'book': passage['book'],
                 'passage': passage['passage'],
-                'theme': ','.join(passage['theme']),
+                'themes': ','.join(passage['themes']),
                 'length': passage['length'],
                 'keywords': ','.join(passage['keywords'])
             })
@@ -169,7 +169,7 @@ class RAGSystem:
                 'relevance_score': 1 - results['distances'][0][i],  # Convert distance to similarity
                 'metadata': results['metadatas'][0][i],
                 'book': results['metadatas'][0][i]['book'],
-                'theme': results['metadatas'][0][i]['theme'].split(','),
+                'themes': results['metadatas'][0][i]['themes'].split(','),
                 'length': results['metadatas'][0][i]['length'],
                 'keywords': results['metadatas'][0][i]['keywords'].split(',')
             }
@@ -212,7 +212,7 @@ class RAGSystem:
             
             # Boost score based on preferred themes
             if 'preferred_themes' in preferences:
-                for theme in passage['theme']:
+                for theme in passage['themes']:
                     if theme in preferences['preferred_themes']:
                         boost = preferences['preferred_themes'][theme]
                         passage['relevance_score'] *= (1 + boost)
@@ -235,7 +235,7 @@ class RAGSystem:
         for passage in passages:
             for topic in self.trending_topics:
                 # Check if trending topic matches passage themes or keywords
-                if topic in passage['theme'] or topic in passage['keywords']:
+                if topic in passage['themes'] or topic in passage['keywords']:
                     passage['relevance_score'] *= 1.15
                     print(f"      ↑ Boosted {passage['id']} (matches trending topic: {topic})")
             
@@ -351,7 +351,7 @@ if __name__ == "__main__":
     for i, passage in enumerate(results, 1):
         print(f"\n   {i}. Score: {passage['relevance_score']:.3f}")
         print(f"      {passage['text'][:100]}...")
-        print(f"      Themes: {', '.join(passage['theme'])}")
+        print(f"      Themes: {', '.join(passage['themes'])}")
     
     # Example 2: With ML preferences
     print("\n\n" + "=" * 80)
