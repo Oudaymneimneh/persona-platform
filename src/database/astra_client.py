@@ -1,6 +1,13 @@
 """
 Astra DB client for Marcus Aurelius AI
 Handles vector database operations for profiles and reflections
+
+DEPRECATED: This module is no longer actively used.
+The application has migrated to PostgreSQL for all database operations.
+This file is kept for reference or potential future vector operations.
+
+Active database client: src/database/postgres_client.py
+Migration date: October 2025
 """
 
 import os
