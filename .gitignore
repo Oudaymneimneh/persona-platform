@@ -14,8 +14,10 @@ build/
 # Environment variables (CRITICAL - keeps your API keys safe!)
 .env
 .env.save
+.env.backup
 .env.local
 .env.*.local
+.env.*.save
 
 # Database files
 *.db
