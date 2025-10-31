@@ -1,0 +1,65 @@
+[
+  {
+    "text": "Chapter XL: Reign Of Justinian.\u2014Part II. Chapter XL: Reign Of Justinian.\u2014Part III. Chapter XL: Reign Of Justinian.\u2014Part IV. Chapter XL: Reign Of Justinian.\u2014Part V.\n\nChapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part I.\n\nConquests Of Justinian In The West.\u2014Character And First Campaigns Of\nBelisarius\u2014He Invades And Subdues The Vandal Kingdom Of Africa\u2014His\nTriumph.\u2014The Gothic War.\u2014He Recovers Sicily, Naples, And Rome.\u2014Siege Of\nRome By The Goths.\u2014Their Retreat And Losses.\u2014Surrender Of Ravenna.\u2014\nGlory Of Belisarius.\u2014His Domestic Shame And Misfortunes. Chapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part II. Chapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part III. Chapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part IV. Chapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part V.\n\nChapter XLII: State Of The Barbaric World.\u2014Part I. State Of The Barbaric World.\u2014Establishment Of The Lombards On the\nDanube.\u2014Tribes And Inroads Of The Sclavonians.\u2014 Origin, Empire, And\nEmbassies Of The Turks.\u2014The Flight Of The Avars.\u2014Chosroes I, Or\nNushirvan, King Of Persia.\u2014His Prosperous Reign And Wars With The\nRomans.\u2014The Colchian Or Lazic War.\u2014The \u00c6thiopians. Chapter XLII: State Of The Barbaric World.\u2014Part II. Chapter XLII: State Of The Barbaric World.\u2014Part III. Chapter XLII: State Of The Barbaric World.\u2014Part IV. Chapter XLIII: Last Victory And Death Of Belisarius, Death Of\nJustinian.\u2014Part I.\n\nRebellions Of Africa.\u2014Restoration Of The Gothic Kingdom By Totila.\u2014Loss\nAnd Recovery Of Rome.\u2014Final Conquest Of Italy By Narses.\u2014Extinction Of\nThe Ostrogoths.\u2014Defeat Of The Franks And Alemanni.\u2014Last Victory,\nDisgrace, And Death Of Belisarius.\u2014Death And Character Of\nJustinian.\u2014Comet, Earthquakes, And Plague. Chapter XLIII: Last Victory And Death Of Belisarius, Death OF\nJustinian.\u2014Part II. Chapter XLIII: Last Victory And Death Of Belisarius, Death Of\nJustinian.\u2014Part III. Chapter XLIII: Last Victory And Death Of Belisarius, Death Of\nJustinian.\u2014Part IV. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part I.",
+    "source": "Marcus Aurelius",
+    "start_pos": 20160,
+    "end_pos": 22229,
+    "score": 1.0,
+    "relevance_reason": "Primary entity match: Or",
+    "metadata": {
+      "extractor": "NERExtractor",
+      "entities": [
+        "Justinian",
+        "Belisarius",
+        "The Vandal Kingdom Of Africa",
+        "Sicily",
+        "Naples",
+        "Rome",
+        "Ravenna",
+        "Justinian",
+        "Justinian",
+        "Justinian",
+        "Justinian",
+        "Sclavonians",
+        "Avars.\u2014Chosroes I",
+        "Or",
+        "Nushirvan",
+        "\u00c6thiopians",
+        "Belisarius",
+        "Italy",
+        "Franks",
+        "Belisarius",
+        "Belisarius",
+        "Belisarius"
+      ],
+      "entity_labels": [
+        "PERSON",
+        "PERSON",
+        "GPE",
+        "GPE",
+        "GPE",
+        "GPE",
+        "GPE",
+        "PERSON",
+        "PERSON",
+        "PERSON",
+        "PERSON",
+        "NORP",
+        "PERSON",
+        "PERSON",
+        "PERSON",
+        "NORP",
+        "PERSON",
+        "GPE",
+        "NORP",
+        "PERSON",
+        "PERSON",
+        "PERSON"
+      ],
+      "matched_targets": [
+        "Or"
+      ],
+      "entity_count": 22
+    }
+  }
+]

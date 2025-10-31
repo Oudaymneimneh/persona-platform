@@ -1,0 +1,259 @@
+{
+  "stage": "1_chunked",
+  "timestamp": "2025-10-29T19:53:06.007165",
+  "data": [
+    {
+      "text": "*** START OF THE PROJECT GUTENBERG EBOOK THE DECLINE AND FALL OF THE ROMAN EMPIRE ***\n\n\n\n\nHistory Of The Decline And Fall Of The Roman Empire\n\nEdward Gibbon, Esq. With notes by the Rev. H. H. Milman\n\nComplete Contents\n\n1782 (Written), 1845 (Revised)\n\n\n\nThere are two Project Gutenberg sets produced by David Reed of the\ncomplete \u201cHistory Of The Decline And Fall Of The Roman Empire\u201d by\nEdward Gibbon: the 1996 edition (PG #731-736) has the advantage of\nincluding all the foonotes by Gibbon and others; the 1997 edition (PG\n#890-895) was provided at that time only in html format and footnotes\nwere not included in the first five volumes of this set. Project Gutenberg files #731-736 in the utf-8 charset are the basis of\nthe present complete edition, #25717. David Reed\u2019s note in the original Project Gutenberg 1997 edition:\n    I want to make this the best etext edition possible for both\n    scholars and the general public and would like to thank those who\n    have helped in making this text better. Especially Dale R.\n    Fredrickson who has hand entered the Greek characters in the\n    footnotes and who has suggested retaining the conjoined ae\n    character in the text. A set in my library of the first original First American Edition of\n1836 was used as a reference for the many questions which came up\nduring the re-proofing and renovation of the 1996 and 1997 Project\nGutenberg editions. Images of spines, front-leaf, frontispiece, and the\ntitlepage of the 1836 set are inserted below along with the two large\nfold out maps.",
+      "start_pos": 0,
+      "end_pos": 1535,
+      "chunk_id": 0,
+      "token_count": 383,
+      "sentence_count": 8,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 8,
+        "char_count": 1535,
+        "first_sentence": "*** START OF THE PROJECT GUTENBERG EBOOK THE DECLINE AND FALL OF THE ROMAN EMPIRE ***\n\n\n\n\nHistory Of",
+        "last_sentence": "Images of spines, front-leaf, frontispiece, and the\ntitlepage of the 1836 set are inserted below alo"
+      }
+    },
+    {
+      "text": "Images of spines, front-leaf, frontispiece, and the\ntitlepage of the 1836 set are inserted below along with the two large\nfold out maps. _DAVID WIDGER_\nFor Project Gutenberg\n\nspines (138K)\n\n\ninside (130K)\n\n\nportrait (157K)\n\n\ntitlepage (41K)\n\nMAPS OF THE ROMAN EMPIRE\n\nWestern Empire\n\n\n          Full Size Original Archive\n\n            wesnwthumb (30K)\n\n\n Full Size     Original Archive\n\n            westswthumb (26K)\n\n\n\n          Full Size Original Archive\n\n            westnethumb (33K)\n\n\n Full Size Original Archive\n\n            westsethumb (41K)\n\n\n      Eastern Empire\n\n\n          Full Size Original Archive\n\n            eastnwthumb (30K)\n\n\n Full Size     Original Archive\n\n            eastswthumb (26K)\n\n\n\n          Full Size Original Archive\n\n            eastnethumb (33K)\n\n\n Full Size Original Archive\n\n            eastsethumb (41K)\n\n\n1996 Project Gutenberg Edition\n\nTable of Contents for Ebooks 731-736\n\n\n\n\nVOLUME ONE\n\n Introduction\n\n Preface By The Editor. Preface Of The Author. Preface To The First Volume. Preface To The Fourth Volume Of The Original Quarto Edition. Chapter I: The Extent Of The Empire In The Age Of The Antonines\u2014Part\n I. The Extent And Military Force Of The Empire In The Age Of The\nAntonines. Chapter I: The Extent Of The Empire In The Age Of The Antonines.\u2014Part\n II. Chapter I: The Extent Of The Empire In The Age Of The Antonines.\u2014Part\n III. Chapter II: The Internal Prosperity In The Age Of The Antonines.\u2014Part\n I. Of The Union And Internal Prosperity Of The Roman Empire, In The Age Of\nThe Antonines. Chapter II: The Internal Prosperity In The Age Of The Antonines.\u2014Part\n II. Chapter II: The Internal Prosperity In The Age Of The Antonines.\u2014Part\n III. Chapter II: The Internal Prosperity In The Age Of The Antonines. Part\n IV. Chapter III: The Constitution In The Age Of The Antonines.\u2014Part I. Of The Constitution Of The Roman Empire, In The Age Of The Antonines. Chapter III: The Constitution In The Age Of The Antonines.\u2014Part II. Chapter IV: The Cruelty, Follies And Murder Of Commodus.\u2014Part I.",
+      "start_pos": 1399,
+      "end_pos": 3430,
+      "chunk_id": 1,
+      "token_count": 507,
+      "sentence_count": 19,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 19,
+        "char_count": 2031,
+        "first_sentence": "Images of spines, front-leaf, frontispiece, and the\ntitlepage of the 1836 set are inserted below alo",
+        "last_sentence": "Chapter IV: The Cruelty, Follies And Murder Of Commodus.\u2014Part I."
+      }
+    },
+    {
+      "text": "Of The Constitution Of The Roman Empire, In The Age Of The Antonines. Chapter III: The Constitution In The Age Of The Antonines.\u2014Part II. Chapter IV: The Cruelty, Follies And Murder Of Commodus.\u2014Part I. The Cruelty, Follies, And Murder Of Commodus\u2014Election Of Pertinax\u2014His\nAttempts To Reform The State\u2014His Assassination By The Pr\u00e6torian Guards. Chapter IV: The Cruelty, Follies And Murder Of Commodus.\u2014Part II. Chapter V: Sale Of The Empire To Didius Julianus.\u2014Part I. Public Sale Of The Empire To Didius Julianus By The Pr\u00e6torian\nGuards\u2014Clodius Albinus In Britain, Pescennius Niger In Syria, And\nSeptimius Severus In Pannonia, Declare Against The Murderers Of\nPertinax\u2014Civil Wars And Victory Of Severus Over His Three\nRivals\u2014Relaxation Of Discipline\u2014New Maxims Of Government. Chapter V: Sale Of The Empire To Didius Julianus.\u2014Part II. Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of\n Macrinus.\u2014Part I. The Death Of Severus.\u2014Tyranny Of Caracalla.\u2014Usurpation Of\nMacrinus.\u2014Follies Of Elagabalus.\u2014Virtues Of Alexander\nSeverus.\u2014Licentiousness Of The Army.\u2014General State Of The Roman\nFinances. Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of\n Macrinus.\u2014Part II. Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of\n Macrinus.\u2014Part III. Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of\n Macrinus.\u2014Part IV. Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of\n Maximin.\u2014Part I. The Elevation And Tyranny Of Maximin.\u2014Rebellion In Africa And Italy,\nUnder The Authority Of The Senate.\u2014Civil Wars And Seditions.\u2014Violent\nDeaths Of Maximin And His Son, Of Maximus And Balbinus, And Of The\nThree Gordians.\u2014 Usurpation And Secular Games Of Philip. Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of\n Maximin.\u2014Part II. Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of\n Maximin.\u2014Part III. Chapter VIII: State Of Persion And Restoration Of The Monarchy.\u2014Part\n I. Of The State Of Persia After The Restoration Of The Monarchy By\nArtaxerxes.",
+      "start_pos": 3228,
+      "end_pos": 5256,
+      "chunk_id": 2,
+      "token_count": 507,
+      "sentence_count": 19,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 19,
+        "char_count": 2028,
+        "first_sentence": "Of The Constitution Of The Roman Empire, In The Age Of The Antonines.",
+        "last_sentence": "Of The State Of Persia After The Restoration Of The Monarchy By\nArtaxerxes."
+      }
+    },
+    {
+      "text": "Chapter VIII: State Of Persion And Restoration Of The Monarchy.\u2014Part\n I. Of The State Of Persia After The Restoration Of The Monarchy By\nArtaxerxes. Chapter VIII: State Of Persion And Restoration Of The Monarchy.\u2014Part\n II. Chapter IX: State Of Germany Until The Barbarians.\u2014Part I. The State Of Germany Till The Invasion Of The Barbarians In The Time Of\nThe Emperor Decius. Chapter IX: State Of Germany Until The Barbarians.\u2014Part II. Chapter IX: State Of Germany Until The Barbarians.\u2014Part III. Chapter X: Emperors Decius, Gallus, \u00c6milianus, Valerian And\n Gallienus\u2014Part I. The Emperors Decius, Gallus, \u00c6milianus, Valerian, And Gallienus.\u2014The\nGeneral Irruption Of The Barbarians.\u2014The Thirty Tyrants. Chapter X: Emperors Decius, Gallus, \u00c6milianus, Valerian And\n Gallienus.\u2014Part II. Chapter X: Emperors Decius, Gallus, \u00c6milianus, Valerian And\n Gallienus.\u2014Part III. Chapter X: Emperors Decius, Gallus, \u00c6milianus, Valerian And\n Gallienus.\u2014Part IV. Chapter XI: Reign Of Claudius, Defeat Of The Goths.\u2014Part I.\n\nReign Of Claudius.\u2014Defeat Of The Goths.\u2014Victories, Triumph, And Death\nOf Aurelian. Chapter XI: Reign Of Claudius, Defeat Of The Goths.\u2014Part II. Chapter XI: Reign Of Claudius, Defeat Of The Goths.\u2014Part III. Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons.\u2014Part I. Conduct Of The Army And Senate After The Death Of Aurelian. \u2014Reigns Of\nTacitus, Probus, Carus, And His Sons. Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons.\u2014Part II. Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons.\u2014Part III. Chapter XIII: Reign Of Diocletian And His Three Associates.\u2014Part I. The Reign Of Diocletian And His Three Associates, Maximian, Galerius,\nAnd Constantius.\u2014General Reestablishment Of Order And Tranquillity.\u2014The\nPersian War, Victory, And Triumph.\u2014The New Form Of\nAdministration.\u2014Abdication And Retirement Of Diocletian And Maximian. Chapter XIII: Reign Of Diocletian And His Three Associates.\u2014Part II. Chapter XIII: Reign Of Diocletian And His Three Associates.\u2014Part III. Chapter XIII: Reign Of Diocletian And His Three Associates.\u2014Part IV.",
+      "start_pos": 5108,
+      "end_pos": 7173,
+      "chunk_id": 3,
+      "token_count": 516,
+      "sentence_count": 25,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 25,
+        "char_count": 2065,
+        "first_sentence": "Chapter VIII: State Of Persion And Restoration Of The Monarchy.\u2014Part\n I.",
+        "last_sentence": "Chapter XIII: Reign Of Diocletian And His Three Associates.\u2014Part IV."
+      }
+    },
+    {
+      "text": "Chapter XIII: Reign Of Diocletian And His Three Associates.\u2014Part III. Chapter XIII: Reign Of Diocletian And His Three Associates.\u2014Part IV. Chapter XIV: Six Emperors At The Same Time, Reunion Of The\n Empire.\u2014Part I. Troubles After The Abdication Of Diocletian.\u2014Death Of\nConstantius.\u2014Elevation Of Constantine And Maxentius.\u2014 Six Emperors At\nThe Same Time.\u2014Death Of Maximian And Galerius.\u2014Victories Of Constantine\nOver Maxentius And Licinus.\u2014Reunion Of The Empire Under The Authority\nOf Constantine. Chapter XIV: Six Emperors At The Same Time, Reunion Of The\n Empire.\u2014Part II. Chapter XIV: Six Emperors At The Same Time, Reunion Of The\n Empire.\u2014Part III. Chapter XIV: Six Emperors At The Same Time, Reunion Of The\n Empire.\u2014Part IV. Chapter XV: Progress Of The Christian Religion.\u2014Part I. The Progress Of The Christian Religion, And The Sentiments, Manners,\nNumbers, And Condition Of The Primitive Christians. Chapter XV: Progress Of The Christian Religion.\u2014Part II. Chapter XV: Progress Of The Christian Religion.\u2014Part III. Chapter XV: Progress Of The Christian Religion.\u2014Part IV. Chapter XV: Progress Of The Christian Religion.\u2014Part V.\n\n Chapter XV: Progress Of The Christian Religion.\u2014Part VI. Chapter XV: Progress Of The Christian Religion.\u2014Part VII\n\n Chapter XV: Progress Of The Christian Religion.\u2014Part VIII. Chapter XV: Progress Of The Christian Religion.\u2014Part IX. VOLUME TWO\n\nChapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part I. The Conduct Of The Roman Government Towards The Christians, From The\nReign Of Nero To That Of Constantine. Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part II. Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part III. Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part IV. Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part V.\n\nChapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part VI. Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part VII.",
+      "start_pos": 7035,
+      "end_pos": 9082,
+      "chunk_id": 4,
+      "token_count": 511,
+      "sentence_count": 22,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 22,
+        "char_count": 2047,
+        "first_sentence": "Chapter XIII: Reign Of Diocletian And His Three Associates.\u2014Part III.",
+        "last_sentence": "Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part VII."
+      }
+    },
+    {
+      "text": "Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part VII. Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part VIII. Chapter XVII: Foundation Of Constantinople.\u2014Part I. Foundation Of Constantinople.\u2014Political System Constantine, And His\nSuccessors.\u2014Military Discipline.\u2014The Palace.\u2014The Finances. Chapter XVII: Foundation Of Constantinople.\u2014Part II. Chapter XVII: Foundation Of Constantinople.\u2014Part III. Chapter XVII: Foundation Of Constantinople.\u2014Part IV. Chapter XVII: Foundation Of Constantinople.\u2014Part V.\n\nChapter XVII: Foundation Of Constantinople.\u2014Part VI. Chapter XVIII: Character Of Constantine And His Sons.\u2014Part I. Character Of Constantine.\u2014Gothic War.\u2014Death Of Constantine.\u2014Division Of\nThe Empire Among His Three Sons.\u2014 Persian War.\u2014Tragic Deaths Of\nConstantine The Younger And Constans.\u2014Usurpation Of Magnentius.\u2014Civil\nWar.\u2014Victory Of Constantius. Chapter XVIII: Character Of Constantine And His Sons.\u2014Part II. Chapter XVIII: Character Of Constantine And His Sons.\u2014Part III. Chapter XVIII: Character Of Constantine And His Sons.\u2014Part IV. Chapter XIX: Constantius Sole Emperor.\u2014Part I.\n\nConstantius Sole Emperor.\u2014Elevation And Death Of Gallus.\u2014 Danger And\nElevation Of Julian.\u2014Sarmatian And Persian Wars.\u2014Victories Of Julian In\nGaul. Chapter XIX: Constantius Sole Emperor.\u2014Part II. Chapter XIX: Constantius Sole Emperor.\u2014Part III. Chapter XIX: Constantius Sole Emperor.\u2014Part IV. Chapter XX: Conversion Of Constantine.\u2014Part I. The Motives, Progress, And Effects Of The Conversion Of\nConstantine.\u2014Legal Establishment And Constitution Of The Christian Or\nCatholic Church. Chapter XX: Conversion Of Constantine.\u2014Part II. Chapter XX: Conversion Of Constantine.\u2014Part III. Chapter XX: Conversion Of Constantine.\u2014Part IV. Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part I.\n\nPersecution Of Heresy.\u2014The Schism Of The Donatists.\u2014The Arian\nControversy.\u2014Athanasius.\u2014Distracted State Of The Church And Empire\nUnder Constantine And His Sons.\u2014 Toleration Of Paganism. Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part II.",
+      "start_pos": 9002,
+      "end_pos": 11089,
+      "chunk_id": 5,
+      "token_count": 521,
+      "sentence_count": 24,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 24,
+        "char_count": 2087,
+        "first_sentence": "Chapter XVI: Conduct Towards The Christians, From Nero To\nConstantine.\u2014Part VII.",
+        "last_sentence": "Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part II."
+      }
+    },
+    {
+      "text": "Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part II. Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part III. Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part IV. Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part V.\n\nChapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part VI. Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part VII. Chapter XXII: Julian Declared Emperor.\u2014Part I.\n\nJulian Is Declared Emperor By The Legions Of Gaul.\u2014His March And\nSuccess.\u2014The Death Of Constantius.\u2014Civil Administration Of Julian. Chapter XXII: Julian Declared Emperor.\u2014Part II. Chapter XXII: Julian Declared Emperor.\u2014Part III. Chapter XXII: Julian Declared Emperor.\u2014Part IV. Chapter XXIII: Reign Of Julian.\u2014Part I. The Religion Of Julian.\u2014Universal Toleration.\u2014He Attempts To Restore\nAnd Reform The Pagan Worship\u2014To Rebuild The Temple Of Jerusalem\u2014His\nArtful Persecution Of The Christians.\u2014Mutual Zeal And Injustice. Chapter XXIII: Reign Of Julian.\u2014Part II. Chapter XXIII: Reign Of Julian.\u2014Part III. Chapter XXIII: Reign Of Julian.\u2014Part IV. Chapter XXIII: Reign Of Julian.\u2014Part V.\n\n\nChapter XXIV: The Retreat And Death Of Julian.\u2014Part I.\n\nResidence Of Julian At Antioch.\u2014His Successful Expedition Against The\nPersians.\u2014Passage Of The Tigris\u2014The Retreat And Death Of\nJulian.\u2014Election Of Jovian.\u2014He Saves The Roman Army By A Disgraceful\nTreaty. Chapter XXIV: The Retreat And Death Of Julian.\u2014Part II. Chapter XXIV: The Retreat And Death Of Julian.\u2014Part III. Chapter XXIV: The Retreat And Death Of Julian.\u2014Part IV. Chapter XXIV: The Retreat And Death Of Julian.\u2014Part V.\n\nChapter XXV: Reigns Of Jovian And Valentinian, Division Of The\nEmpire.\u2014Part I. The Government And Death Of Jovian.\u2014Election Of Valentinian, Who\nAssociates His Brother Valens, And Makes The Final Division Of The\nEastern And Western Empires.\u2014 Revolt Of Procopius.\u2014Civil And\nEcclesiastical Administration.\u2014Germany.\u2014Britain.\u2014Africa.\u2014The East.\u2014 The\nDanube.\u2014Death Of Valentinian.\u2014His Two Sons, Gratian And Valentinian\nII., Succeed To The Western Empire.",
+      "start_pos": 11024,
+      "end_pos": 13087,
+      "chunk_id": 6,
+      "token_count": 515,
+      "sentence_count": 20,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 20,
+        "char_count": 2063,
+        "first_sentence": "Chapter XXI: Persecution Of Heresy, State Of The Church.\u2014Part II.",
+        "last_sentence": "The Government And Death Of Jovian.\u2014Election Of Valentinian, Who\nAssociates His Brother Valens, And "
+      }
+    },
+    {
+      "text": "The Government And Death Of Jovian.\u2014Election Of Valentinian, Who\nAssociates His Brother Valens, And Makes The Final Division Of The\nEastern And Western Empires.\u2014 Revolt Of Procopius.\u2014Civil And\nEcclesiastical Administration.\u2014Germany.\u2014Britain.\u2014Africa.\u2014The East.\u2014 The\nDanube.\u2014Death Of Valentinian.\u2014His Two Sons, Gratian And Valentinian\nII., Succeed To The Western Empire. Chapter XXV: Reigns Of Jovian And Valentinian, Division Of The\nEmpire.\u2014Part II. Chapter XXV: Reigns Of Jovian And Valentinian, Division Of The\nEmpire.\u2014Part III. Chapter XXV: Reigns Of Jovian And Valentinian, Division Of The\nEmpire.\u2014Part IV. Chapter XXV: Reigns Of Jovian And Valentinian, Division Of The\nEmpire.\u2014Part V.\n\nChapter XXV: Reigns Of Jovian And Valentinian, Division Of The\nEmpire.\u2014Part VI. Chapter XXV: Reigns Of Jovian And Valentinian, Division Of The\nEmpire.\u2014Part VII. Chapter XXVI: Progress of The Huns.\u2014Part I. Manners Of The Pastoral Nations.\u2014Progress Of The Huns, From China To\nEurope.\u2014Flight Of The Goths.\u2014They Pass The Danube.\u2014Gothic War.\u2014Defeat\nAnd Death Of Valens.\u2014Gratian Invests Theodosius With The Eastern\nEmpire.\u2014His Character And Success.\u2014Peace And Settlement Of The Goths. Chapter XXVI: Progress of The Huns.\u2014Part II. Chapter XXVI: Progress of The Huns.\u2014Part III. Chapter XXVI: Progress of The Huns.\u2014Part IV. Chapter XXVI: Progress of The Huns.\u2014Part V.\n\nVOLUME THREE\n\nChapter XXVII: Civil Wars, Reign Of Theodosius.\u2014Part I. Death Of Gratian.\u2014Ruin Of Arianism.\u2014St. Ambrose.\u2014First Civil War,\nAgainst Maximus.\u2014Character, Administration, And Penance Of\nTheodosius.\u2014Death Of Valentinian II.\u2014Second Civil War, Against\nEugenius.\u2014Death Of Theodosius. Chapter XXVII: Civil Wars, Reign Of Theodosius.\u2014Part II. Chapter XXVII: Civil Wars, Reign Of Theodosius.\u2014Part III. Chapter XXVII: Civil Wars, Reign Of Theodosius.\u2014Part IV. Chapter XXVII: Civil Wars, Reign Of Theodosius.\u2014Part V.\n\nChapter XXVIII: Destruction Of Paganism.\u2014Part I. Final Destruction Of Paganism.\u2014Introduction Of The Worship Of Saints,\nAnd Relics, Among The Christians. Chapter XXVIII: Destruction Of Paganism.\u2014Part II.",
+      "start_pos": 12719,
+      "end_pos": 14789,
+      "chunk_id": 7,
+      "token_count": 517,
+      "sentence_count": 20,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 20,
+        "char_count": 2070,
+        "first_sentence": "The Government And Death Of Jovian.\u2014Election Of Valentinian, Who\nAssociates His Brother Valens, And ",
+        "last_sentence": "Chapter XXVIII: Destruction Of Paganism.\u2014Part II."
+      }
+    },
+    {
+      "text": "Final Destruction Of Paganism.\u2014Introduction Of The Worship Of Saints,\nAnd Relics, Among The Christians. Chapter XXVIII: Destruction Of Paganism.\u2014Part II. Chapter XXVIII: Destruction Of Paganism.\u2014Part III. Chapter XXIX: Division Of Roman Empire Between Sons Of Theodosius.\u2014Part\nI. Final Division Of The Roman Empire Between The Sons Of\nTheodosius.\u2014Reign Of Arcadius And Honorius\u2014Administration Of Rufinus\nAnd Stilicho.\u2014Revolt And Defeat Of Gildo In Africa. Chapter XXIX: Division Of Roman Empire Between Sons Of Theodosius.\u2014Part\nII. Chapter XXX: Revolt Of The Goths.\u2014Part I. Revolt Of The Goths.\u2014They Plunder Greece.\u2014Two Great Invasions Of Italy\nBy Alaric And Radagaisus.\u2014They Are Repulsed By Stilicho.\u2014The Germans\nOverrun Gaul.\u2014Usurpation Of Constantine In The West.\u2014Disgrace And Death\nOf Stilicho. Chapter XXX: Revolt Of The Goths.\u2014Part II. Chapter XXX: Revolt Of The Goths.\u2014Part III. Chapter XXX: Revolt Of The Goths.\u2014Part IV. Chapter XXX: Revolt Of The Goths.\u2014Part V.\n\nChapter XXXI: Invasion Of Italy, Occupation Of Territories By\nBarbarians.\u2014Part I. Invasion Of Italy By Alaric.\u2014Manners Of The Roman Senate And\nPeople.\u2014Rome Is Thrice Besieged, And At Length Pillaged, By The\nGoths.\u2014Death Of Alaric.\u2014The Goths Evacuate Italy.\u2014Fall Of\nConstantine.\u2014Gaul And Spain Are Occupied By The Barbarians. \u2014Independence Of Britain. Chapter XXXI: Invasion Of Italy, Occupation Of Territories By\nBarbarians.\u2014Part II. Chapter XXXI: Invasion Of Italy, Occupation Of Territories By\nBarbarians.\u2014Part III. Chapter XXXI: Invasion Of Italy, Occupation Of Territories By\nBarbarians.\u2014Part IV. Chapter XXXI: Invasion Of Italy, Occupation Of Territories By\nBarbarians.\u2014Part V.\n\nChapter XXXI: Invasion Of Italy, Occupation Of Territories By\nBarbarians.\u2014Part VI. Chapter XXXI: Invasion Of Italy, Occupation Of Territories By\nBarbarians.\u2014Part VII. Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II.\u2014Part I.\n\nArcadius Emperor Of The East.\u2014Administration And Disgrace Of\nEutropius.\u2014Revolt Of Gainas.\u2014Persecution Of St. John\nChrysostom.\u2014Theodosius II.",
+      "start_pos": 14636,
+      "end_pos": 16668,
+      "chunk_id": 8,
+      "token_count": 508,
+      "sentence_count": 20,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 20,
+        "char_count": 2032,
+        "first_sentence": "Final Destruction Of Paganism.\u2014Introduction Of The Worship Of Saints,\nAnd Relics, Among The Christia",
+        "last_sentence": "Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II.\u2014Part I.\n\nArcadius Emperor Of The East.\u2014A"
+      }
+    },
+    {
+      "text": "Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II.\u2014Part I.\n\nArcadius Emperor Of The East.\u2014Administration And Disgrace Of\nEutropius.\u2014Revolt Of Gainas.\u2014Persecution Of St. John\nChrysostom.\u2014Theodosius II. Emperor Of The East.\u2014His Sister\nPulcheria.\u2014His Wife Eudocia.\u2014The Persian War, And Division Of Armenia. Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II.\u2014Part II. Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II.\u2014Part III. Chapter XXXIII: Conquest Of Africa By The Vandals.\u2014Part I. Death Of Honorius.\u2014Valentinian III.\u2014Emperor Of The East. \u2014Administration Of His Mother Placidia\u2014Aetius And Boniface.\u2014Conquest Of\nAfrica By The Vandals. Chapter XXXIII: Conquest Of Africa By The Vandals.\u2014Part II. Chapter XXXIV: Attila.\u2014Part I. The Character, Conquests, And Court Of Attila, King Of The Huns.\u2014Death\nOf Theodosius The Younger.\u2014Elevation Of Marcian To The Empire Of The\nEast. Chapter XXXIV: Attila.\u2014Part II. Chapter XXXIV: Attila.\u2014Part III. Chapter XXXV: Invasion By Attila.\u2014Part I. Invasion Of Gaul By Attila.\u2014He Is Repulsed By Aetius And The\nVisigoths.\u2014Attila Invades And Evacuates Italy.\u2014The Deaths Of Attila,\nAetius, And Valentinian The Third. Chapter XXXV: Invasion By Attila.\u2014Part II. Chapter XXXV: Invasion By Attila.\u2014Part III. Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part I.\n\nSack Of Rome By Genseric, King Of The Vandals.\u2014His Naval\nDepredations.\u2014Succession Of The Last Emperors Of The West, Maximus,\nAvitus, Majorian, Severus, Anthemius, Olybrius, Glycerius, Nepos,\nAugustulus.\u2014Total Extinction Of The Western Empire.\u2014Reign Of Odoacer,\nThe First Barbarian King Of Italy. Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part II. Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part III. Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part IV. Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part V.\n\nChapter XXXVII: Conversion Of The Barbarians To Christianity.\u2014Part I.",
+      "start_pos": 16459,
+      "end_pos": 18404,
+      "chunk_id": 9,
+      "token_count": 486,
+      "sentence_count": 21,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 21,
+        "char_count": 1945,
+        "first_sentence": "Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II.\u2014Part I.\n\nArcadius Emperor Of The East.\u2014A",
+        "last_sentence": "Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part V.\n\nChapter XXXVII: Conversion Of The Ba"
+      }
+    },
+    {
+      "text": "Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part IV. Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part V.\n\nChapter XXXVII: Conversion Of The Barbarians To Christianity.\u2014Part I. Origin Progress, And Effects Of The Monastic Life.\u2014 Conversion Of The\nBarbarians To Christianity And Arianism.\u2014 Persecution Of The Vandals In\nAfrica.\u2014Extinction Of Arianism Among The Barbarians. Chapter XXXVII: Conversion Of The Barbarians To Christianity.\u2014Part II. Chapter XXXVII: Conversion Of The Barbarians To Christianity.\u2014Part III. Chapter XXXVII: Conversion Of The Barbarians To Christianity.\u2014Part IV. Chapter XXXVIII: Reign Of Clovis.\u2014Part I.\n\nReign And Conversion Of Clovis.\u2014His Victories Over The Alemanni,\nBurgundians, And Visigoths.\u2014Establishment Of The French Monarchy In\nGaul.\u2014Laws Of The Barbarians.\u2014State Of The Romans.\u2014The Visigoths Of\nSpain.\u2014Conquest Of Britain By The Saxons. Chapter XXXVIII: Reign Of Clovis.\u2014Part II. Chapter XXXVIII: Reign Of Clovis.\u2014Part III. Chapter XXXVIII: Reign Of Clovis.\u2014Part IV. Chapter XXXVIII: Reign Of Clovis.\u2014Part V.\n\nChapter XXXVIII: Reign Of Clovis.\u2014Part VI. VOLUME FOUR\n\nChapter XXXIX: Gothic Kingdom Of Italy.\u2014Part I.\n\nZeno And Anastasius, Emperors Of The East.\u2014Birth, Education, And First\nExploits Of Theodoric The Ostrogoth.\u2014 His Invasion And Conquest Of\nItaly.\u2014The Gothic Kingdom Of Italy.\u2014State Of The West.\u2014Military And\nCivil Government.\u2014 The Senator Boethius.\u2014Last Acts And Death Of\nTheodoric. Chapter XXXIX: Gothic Kingdom Of Italy.\u2014Part II. Chapter XXXIX: Gothic Kingdom Of Italy.\u2014Part III. Chapter XL: Reign Of Justinian.\u2014Part I.\n\nElevation Of Justin The Elder.\u2014Reign Of Justinian.\u2014I. The Empress\nTheodora.\u2014II. Factions Of The Circus, And Sedition Of\nConstantinople.\u2014III. Trade And Manufacture Of Silk.\u2014 IV. Finances And\nTaxes.\u2014V. Edifices Of Justinian.\u2014Church Of St. Sophia.\u2014Fortifications\nAnd Frontiers Of The Eastern Empire.\u2014Abolition Of The Schools Of\nAthens, And The Consulship Of Rome. Chapter XL: Reign Of Justinian.\u2014Part II. Chapter XL: Reign Of Justinian.\u2014Part III. Chapter XL: Reign Of Justinian.\u2014Part IV.",
+      "start_pos": 18207,
+      "end_pos": 20283,
+      "chunk_id": 10,
+      "token_count": 519,
+      "sentence_count": 23,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 23,
+        "char_count": 2076,
+        "first_sentence": "Chapter XXXVI: Total Extinction Of The Western Empire.\u2014Part IV.",
+        "last_sentence": "Chapter XL: Reign Of Justinian.\u2014Part IV."
+      }
+    },
+    {
+      "text": "Chapter XL: Reign Of Justinian.\u2014Part II. Chapter XL: Reign Of Justinian.\u2014Part III. Chapter XL: Reign Of Justinian.\u2014Part IV. Chapter XL: Reign Of Justinian.\u2014Part V.\n\nChapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part I.\n\nConquests Of Justinian In The West.\u2014Character And First Campaigns Of\nBelisarius\u2014He Invades And Subdues The Vandal Kingdom Of Africa\u2014His\nTriumph.\u2014The Gothic War.\u2014He Recovers Sicily, Naples, And Rome.\u2014Siege Of\nRome By The Goths.\u2014Their Retreat And Losses.\u2014Surrender Of Ravenna.\u2014\nGlory Of Belisarius.\u2014His Domestic Shame And Misfortunes. Chapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part II. Chapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part III. Chapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part IV. Chapter XLI: Conquests Of Justinian, Character Of Balisarius.\u2014Part V.\n\nChapter XLII: State Of The Barbaric World.\u2014Part I. State Of The Barbaric World.\u2014Establishment Of The Lombards On the\nDanube.\u2014Tribes And Inroads Of The Sclavonians.\u2014 Origin, Empire, And\nEmbassies Of The Turks.\u2014The Flight Of The Avars.\u2014Chosroes I, Or\nNushirvan, King Of Persia.\u2014His Prosperous Reign And Wars With The\nRomans.\u2014The Colchian Or Lazic War.\u2014The \u00c6thiopians. Chapter XLII: State Of The Barbaric World.\u2014Part II. Chapter XLII: State Of The Barbaric World.\u2014Part III. Chapter XLII: State Of The Barbaric World.\u2014Part IV. Chapter XLIII: Last Victory And Death Of Belisarius, Death Of\nJustinian.\u2014Part I.\n\nRebellions Of Africa.\u2014Restoration Of The Gothic Kingdom By Totila.\u2014Loss\nAnd Recovery Of Rome.\u2014Final Conquest Of Italy By Narses.\u2014Extinction Of\nThe Ostrogoths.\u2014Defeat Of The Franks And Alemanni.\u2014Last Victory,\nDisgrace, And Death Of Belisarius.\u2014Death And Character Of\nJustinian.\u2014Comet, Earthquakes, And Plague. Chapter XLIII: Last Victory And Death Of Belisarius, Death OF\nJustinian.\u2014Part II. Chapter XLIII: Last Victory And Death Of Belisarius, Death Of\nJustinian.\u2014Part III. Chapter XLIII: Last Victory And Death Of Belisarius, Death Of\nJustinian.\u2014Part IV. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part I.",
+      "start_pos": 20160,
+      "end_pos": 22229,
+      "chunk_id": 11,
+      "token_count": 517,
+      "sentence_count": 17,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 17,
+        "char_count": 2069,
+        "first_sentence": "Chapter XL: Reign Of Justinian.\u2014Part II.",
+        "last_sentence": "Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part I."
+      }
+    },
+    {
+      "text": "Chapter XLIII: Last Victory And Death Of Belisarius, Death Of\nJustinian.\u2014Part IV. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part I. Idea Of The Roman Jurisprudence.\u2014The Laws Of The Kings\u2014The Twelve Of\nThe Decemvirs.\u2014The Laws Of The People.\u2014The Decrees Of The Senate.\u2014The\nEdicts Of The Magistrates And Emperors\u2014Authority Of The\nCivilians.\u2014Code, Pandects, Novels, And Institutes Of Justinian:\u2014I. Rights Of Persons.\u2014II. Rights Of Things.\u2014III. Private Injuries And\nActions.\u2014IV. Crimes And Punishments. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part II. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part III. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part IV. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part V.\n\nChapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part VI. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part VII. Chapter XLIV: Idea Of The Roman Jurisprudence.\u2014Part VIII. Chapter XLV: State Of Italy Under The Lombards.\u2014Part I.\n\nReign Of The Younger Justin.\u2014Embassy Of The Avars.\u2014Their Settlement On\nThe Danube.\u2014Conquest Of Italy By The Lombards.\u2014Adoption And Reign Of\nTiberius.\u2014Of Maurice.\u2014 State Of Italy Under The Lombards And The\nExarchs.\u2014Of Ravenna.\u2014Distress Of Rome.\u2014Character And Pontificate Of\nGregory The First. Chapter XLV: State Of Italy Under The Lombards.\u2014Part II. Chapter XLV: State Of Italy Under The Lombards.\u2014Part III. Chapter XLVI: Troubles In Persia.\u2014Part I.\n\nRevolutions On Persia After The Death Of Chosroes On Nushirvan.\u2014His Son\nHormouz, A Tyrant, Is Deposed.\u2014 Usurpation Of Baharam.\u2014Flight And\nRestoration Of Chosroes II.\u2014His Gratitude To The Romans.\u2014The Chagan Of\nThe Avars.\u2014 Revolt Of The Army Against Maurice.\u2014His Death.\u2014Tyranny Of\nPhocas.\u2014Elevation Of Heraclius.\u2014The Persian War.\u2014Chosroes Subdues\nSyria, Egypt, And Asia Minor.\u2014Siege Of Constantinople By The Persians\nAnd Avars.\u2014Persian Expeditions.\u2014Victories And Triumph Of Heraclius. Chapter XLVI: Troubles In Persia.\u2014Part II. Chapter XLVI: Troubles In Persia.\u2014Part III. Chapter XLVI: Troubles In Persia.\u2014Part IV.",
+      "start_pos": 22093,
+      "end_pos": 24111,
+      "chunk_id": 12,
+      "token_count": 504,
+      "sentence_count": 20,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 20,
+        "char_count": 2018,
+        "first_sentence": "Chapter XLIII: Last Victory And Death Of Belisarius, Death Of\nJustinian.\u2014Part IV.",
+        "last_sentence": "Chapter XLVI: Troubles In Persia.\u2014Part IV."
+      }
+    },
+    {
+      "text": "Chapter XLVI: Troubles In Persia.\u2014Part II. Chapter XLVI: Troubles In Persia.\u2014Part III. Chapter XLVI: Troubles In Persia.\u2014Part IV. Chapter XLVII: Ecclesiastical Discord.\u2014Part I.\n\nTheological History Of The Doctrine Of The Incarnation.\u2014The Human And\nDivine Nature Of Christ.\u2014Enmity Of The Patriarchs Of Alexandria And\nConstantinople.\u2014St. Cyril And Nestorius. \u2014Third General Council Of\nEphesus.\u2014Heresy Of Eutyches.\u2014 Fourth General Council Of\nChalcedon.\u2014Civil And Ecclesiastical Discord.\u2014Intolerance Of\nJustinian.\u2014The Three Chapters.\u2014The Monothelite Controversy.\u2014State Of\nThe Oriental Sects:\u2014I. The Nestorians.\u2014II. The Jacobites.\u2014 III. The\nMaronites.\u2014IV. The Armenians.\u2014V. The Copts And Abyssinians. Chapter XLVII: Ecclesiastical Discord.\u2014Part II. Chapter XLVII: Ecclesiastical Discord.\u2014Part III. Chapter XLVII: Ecclesiastical Discord.\u2014Part IV. Chapter XLVII: Ecclesiastical Discord.\u2014Part V.\n\nChapter XLVII: Ecclesiastical Discord.\u2014Part VI. Chapter XLVIII: Succession And Characters Of The Greek Emperors.\u2014Part\nI. Plan Of The Two Last Volumes.\u2014Succession And Characters Of The Greek\nEmperors Of Constantinople, From The Time Of Heraclius To The Latin\nConquest. Chapter XLVIII: Succession And Characters Of The Greek Emperors.\u2014Part\nII. Chapter XLVIII: Succession And Characters Of The Greek Emperors.\u2014Part\nIII. Chapter XLVIII: Succession And Characters Of The Greek Emperors.\u2014Part\nIV. Chapter XLVIII: Succession And Characters Of The Greek Emperors.\u2014Part\nV.\n\nVOLUME FIVE\n\nChapter XLIX: Conquest Of Italy By The Franks.\u2014Part I. Introduction, Worship, And Persecution Of Images.\u2014Revolt Of Italy And\nRome.\u2014Temporal Dominion Of The Popes.\u2014Conquest Of Italy By The\nFranks.\u2014Establishment Of Images.\u2014Character And Coronation Of\nCharlemagne.\u2014Restoration And Decay Of The Roman Empire In The\nWest.\u2014Independence Of Italy.\u2014 Constitution Of The Germanic Body. Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part II. Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part III. Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part IV.",
+      "start_pos": 23982,
+      "end_pos": 25993,
+      "chunk_id": 13,
+      "token_count": 502,
+      "sentence_count": 25,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 25,
+        "char_count": 2011,
+        "first_sentence": "Chapter XLVI: Troubles In Persia.\u2014Part II.",
+        "last_sentence": "Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part IV."
+      }
+    },
+    {
+      "text": "Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part II. Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part III. Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part IV. Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part V.\n\nChapter XLIX: Conquest Of Italy By The Franks.\u2014Part VI. Chapter L: Description Of Arabia And Its Inhabitants.\u2014Part I. Description Of Arabia And Its Inhabitants.\u2014Birth, Character, And\nDoctrine Of Mahomet.\u2014He Preaches At Mecca.\u2014 Flies To Medina.\u2014Propagates\nHis Religion By The Sword.\u2014 Voluntary Or Reluctant Submission Of The\nArabs.\u2014His Death And Successors.\u2014The Claims And Fortunes Of Ali And His\nDescendants. Chapter L: Description Of Arabia And Its Inhabitants.\u2014Part II. Chapter L: Description Of Arabia And Its Inhabitants.\u2014Part III. Chapter L: Description Of Arabia And Its Inhabitants.\u2014Part IV. Chapter L: Description Of Arabia And Its Inhabitants.\u2014Part V.\n\nChapter L: Description Of Arabia And Its Inhabitants.\u2014Part VI. Chapter L: Description Of Arabia And Its Inhabitants.\u2014Part VII. Chapter L: Description Of Arabia And Its Inhabitants.\u2014Part VIII. Chapter LI: Conquests By The Arabs.\u2014Part I. The Conquest Of Persia, Syria, Egypt, Africa, And Spain, By The Arabs\nOr Saracens.\u2014Empire Of The Caliphs, Or Successors Of Mahomet.\u2014State Of\nThe Christians, &c., Under Their Government. Chapter LI: Conquests By The Arabs.\u2014Part II. Chapter LI: Conquests By The Arabs.\u2014Part III. Chapter LI: Conquests By The Arabs.\u2014Part IV. Chapter LI: Conquests By The Arabs.\u2014Part V.\n\nChapter LI: Conquests By The Arabs.\u2014Part VI. Chapter LI: Conquests By The Arabs.\u2014Part VII. Chapter LII: More Conquests By The Arabs.\u2014Part I. The Two Sieges Of Constantinople By The Arabs.\u2014Their Invasion Of\nFrance, And Defeat By Charles Martel.\u2014Civil War Of The Ommiades And\nAbbassides.\u2014Learning Of The Arabs.\u2014 Luxury Of The Caliphs.\u2014Naval\nEnterprises On Crete, Sicily, And Rome.\u2014Decay And Division Of The\nEmpire Of The Caliphs. \u2014Defeats And Victories Of The Greek Emperors. Chapter LII: More Conquests By The Arabs.\u2014Part II. Chapter LII: More Conquests By The Arabs.\u2014Part III.",
+      "start_pos": 25825,
+      "end_pos": 27891,
+      "chunk_id": 14,
+      "token_count": 516,
+      "sentence_count": 24,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 24,
+        "char_count": 2066,
+        "first_sentence": "Chapter XLIX: Conquest Of Italy By The Franks.\u2014Part II.",
+        "last_sentence": "Chapter LII: More Conquests By The Arabs.\u2014Part III."
+      }
+    },
+    {
+      "text": "\u2014Defeats And Victories Of The Greek Emperors. Chapter LII: More Conquests By The Arabs.\u2014Part II. Chapter LII: More Conquests By The Arabs.\u2014Part III. Chapter LII: More Conquests By The Arabs.\u2014Part IV. Chapter LII: More Conquests By The Arabs.\u2014Part V.\n\nChapter LIII: Fate Of The Eastern Empire.\u2014Part I. Fate Of The Eastern Empire In The Tenth Century.\u2014Extent And\nDivision.\u2014Wealth And Revenue.\u2014Palace Of Constantinople.\u2014 Titles And\nOffices.\u2014Pride And Power Of The Emperors.\u2014 Tactics Of The Greeks,\nArabs, And Franks.\u2014Loss Of The Latin Tongue.\u2014Studies And Solitude Of\nThe Greeks. Chapter LIII: Fate Of The Eastern Empire.\u2014Part II. Chapter LIII: Fate Of The Eastern Empire.\u2014Part III. Chapter LIII: Fate Of The Eastern Empire.\u2014Part IV. Chapter LIV: Origin And Doctrine Of The Paulicians.\u2014Part I. Origin And Doctrine Of The Paulicians.\u2014Their Persecution By The Greek\nEmperors.\u2014Revolt In Armenia &c.\u2014Transplantation Into\nThrace.\u2014Propagation In The West.\u2014The Seeds, Character, And Consequences\nOf The Reformation. Chapter LIV: Origin And Doctrine Of The Paulicians.\u2014Part II. Chapter LV: The Bulgarians, The Hungarians And The Russians.\u2014Part I. The Bulgarians.\u2014Origin, Migrations, And Settlement Of The\nHungarians.\u2014Their Inroads In The East And West.\u2014The Monarchy Of\nRussia.\u2014Geography And Trade.\u2014Wars Of The Russians Against The Greek\nEmpire.\u2014Conversion Of The Barbarians. Chapter LV: The Bulgarians, The Hungarians And The Russians.\u2014Part II. Chapter LV: The Bulgarians, The Hungarians And The Russians.\u2014Part III. Chapter LVI: The Saracens, The Franks And The Normans.\u2014Part I. The Saracens, Franks, And Greeks, In Italy.\u2014First Adventures And\nSettlement Of The Normans.\u2014Character And Conquest Of Robert Guiscard,\nDuke Of Apulia\u2014Deliverance Of Sicily By His Brother Roger.\u2014Victories Of\nRobert Over The Emperors Of The East And West.\u2014Roger, King Of Sicily,\nInvades Africa And Gree",
+      "start_pos": 27743,
+      "end_pos": 29610,
+      "chunk_id": 15,
+      "token_count": 466,
+      "sentence_count": 18,
+      "metadata": {
+        "source": "pilot",
+        "sentence_count": 18,
+        "char_count": 1867,
+        "first_sentence": "\u2014Defeats And Victories Of The Greek Emperors.",
+        "last_sentence": "The Saracens, Franks, And Greeks, In Italy.\u2014First Adventures And\nSettlement Of The Normans.\u2014Characte"
+      }
+    }
+  ],
+  "stats": {
+    "start_time": "2025-10-29T19:49:14.763924",
+    "stages": {
+      "1_chunking": {
+        "input_chars": 30000,
+        "input_words": 4154,
+        "output_chunks": 16,
+        "elapsed_sec": 0.0
+      }
+    },
+    "costs": {},
+    "errors": []
+  }
+}

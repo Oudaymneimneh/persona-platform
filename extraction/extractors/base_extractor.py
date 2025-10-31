@@ -645,3 +645,7 @@ if __name__ == '__main__':
     print("All component tests passed! ✓")
     print("\nNext: Implement concrete extractor classes that inherit from BaseExtractor")
 
+
+
+
+

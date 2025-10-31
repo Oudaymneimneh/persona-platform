@@ -1,0 +1,24 @@
+{
+  "start_time": "2025-10-29T19:52:42.323486",
+  "stages": {
+    "1_chunking": {
+      "input_words": 4154,
+      "output_chunks": 16,
+      "elapsed_sec": 0.01
+    },
+    "2_ner": {
+      "input_chunks": 16,
+      "output_chunks": 1,
+      "pass_rate_pct": 6.2,
+      "elapsed_sec": 2.15
+    },
+    "3_dedup": {
+      "input_chunks": 1,
+      "output_chunks": 1,
+      "removed_duplicates": 0,
+      "elapsed_sec": 0.0
+    }
+  },
+  "end_time": "2025-10-29T19:52:44.480074",
+  "final_chunk_count": 1
+}

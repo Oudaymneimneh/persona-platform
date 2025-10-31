@@ -1,0 +1,318 @@
+# =====================================================
+# GraphQL Schema for Marcus AI Persona Platform
+# =====================================================
+# Apollo/Helix-compatible schema for Replit dashboard
+# Provides queries, mutations, and subscriptions for
+# the full extraction pipeline
+
+scalar DateTime
+scalar JSON
+scalar UUID
+
+# =====================================================
+# ENUMS
+# =====================================================
+
+enum JobStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+  CANCELLED
+}
+
+enum PipelineStage {
+  CHUNKING
+  NER
+  SEMANTIC
+  LLM
+  DEDUP
+  EXPORT
+}
+
+enum SourceType {
+  FILE
+  URL
+  TEXT
+}
+
+enum NodeType {
+  MEMORY
+  KNOWLEDGE
+  DIALOGUE
+  PROFILING
+  BELIEF
+  EMOTION
+}
+
+enum EdgeType {
+  INFLUENCES
+  CONTAINS
+  RELATED_TO
+}
+
+enum MetricType {
+  ACTIVE_MODULES
+  SYSTEM_HEALTH
+  LATENCY
+  COST
+  MEMORY_USAGE
+  CONVERSATIONS
+}
+
+# =====================================================
+# TYPES
+# =====================================================
+
+type Document {
+  id: UUID!
+  userId: UUID!
+  title: String!
+  sourceType: SourceType!
+  sourceUrl: String
+  filePath: String
+  contentPreview: String
+  contentLength: Int
+  mimeType: String
+  metadata: JSON
+  createdAt: DateTime!
+  updatedAt: DateTime!
+  jobs: [Job!]!
+}
+
+type Job {
+  id: UUID!
+  userId: UUID!
+  document: Document
+  status: JobStatus!
+  stage: PipelineStage
+  config: JSON!
+  progressPercent: Int!
+  errorMessage: String
+  startedAt: DateTime
+  completedAt: DateTime
+  durationMs: Int
+  createdAt: DateTime!
+  updatedAt: DateTime!
+  chunks: [Chunk!]!
+  metrics: [Metric!]!
+  chunkCount: Int!
+  avgChunkScore: Float
+}
+
+type Chunk {
+  id: UUID!
+  jobId: UUID!
+  documentId: UUID!
+  text: String!
+  startPos: Int!
+  endPos: Int!
+  chunkIndex: Int
+  nerScore: Float
+  semanticScore: Float
+  llmScore: Float
+  finalScore: Float
+  extractorType: String
+  entities: [Entity!]!
+  relevanceReason: String
+  metadata: JSON
+  createdAt: DateTime!
+}
+
+type Entity {
+  text: String!
+  type: String!
+  count: Int!
+}
+
+type Metric {
+  id: UUID!
+  userId: UUID!
+  jobId: UUID
+  metricType: MetricType!
+  metricName: String!
+  metricValue: Float!
+  metricUnit: String
+  metadata: JSON
+  recordedAt: DateTime!
+}
+
+type BrainNode {
+  id: UUID!
+  userId: UUID!
+  jobId: UUID
+  nodeType: NodeType!
+  label: String!
+  description: String
+  chunks: [Chunk!]!
+  metadata: JSON
+  createdAt: DateTime!
+  edges: [BrainEdge!]!
+}
+
+type BrainEdge {
+  id: UUID!
+  userId: UUID!
+  jobId: UUID
+  sourceNode: BrainNode!
+  targetNode: BrainNode!
+  edgeType: EdgeType
+  weight: Float!
+  metadata: JSON
+  createdAt: DateTime!
+}
+
+# =====================================================
+# DASHBOARD AGGREGATIONS
+# =====================================================
+
+type DashboardMetrics {
+  activeModules: Int!
+  activeModulesChange: Float
+  recentConversations: Int!
+  conversationsChange: Float
+  memoryUsageGB: Float!
+  memoryUsageChange: Float
+  systemHealth: Float!
+  systemHealthChange: Float
+  avgLatencyMs: Float!
+  avgLatencyChange: Float
+  costPerDay: Float!
+  costChange: Float
+  period: String!
+  lastUpdated: DateTime!
+}
+
+type BrainMap {
+  nodes: [BrainNode!]!
+  edges: [BrainEdge!]!
+  metadata: JSON
+}
+
+type PipelineStats {
+  totalJobs: Int!
+  completedJobs: Int!
+  failedJobs: Int!
+  totalChunks: Int!
+  avgChunksPerJob: Float!
+  avgJobDurationMs: Float!
+  successRate: Float!
+  last24Hours: DashboardMetrics!
+}
+
+# =====================================================
+# INPUTS
+# =====================================================
+
+input CreateDocumentInput {
+  title: String!
+  sourceType: SourceType!
+  sourceUrl: String
+  content: String
+  metadata: JSON
+}
+
+input RunPipelineInput {
+  documentId: UUID!
+  config: PipelineConfigInput
+}
+
+input PipelineConfigInput {
+  semanticSimilarityThreshold: Float
+  llmRelevanceThreshold: Float
+  minConfidenceScore: Float
+  chunkSize: Int
+  chunkOverlap: Int
+  requireEntityMatch: Boolean
+  deduplicate: Boolean
+}
+
+input UpdateConfigInput {
+  semanticSimilarityThreshold: Float
+  llmRelevanceThreshold: Float
+  minConfidenceScore: Float
+  chunkSize: Int
+  chunkOverlap: Int
+}
+
+input ChunkFilter {
+  jobId: UUID
+  minScore: Float
+  extractorType: String
+  searchText: String
+}
+
+# =====================================================
+# QUERIES
+# =====================================================
+
+type Query {
+  # Dashboard
+  dashboardMetrics(period: String = "24h"): DashboardMetrics!
+  pipelineStats: PipelineStats!
+  
+  # Documents
+  documents(limit: Int = 50, offset: Int = 0): [Document!]!
+  document(id: UUID!): Document
+  
+  # Jobs
+  jobs(status: JobStatus, limit: Int = 50, offset: Int = 0): [Job!]!
+  job(id: UUID!): Job
+  recentJobs(limit: Int = 10): [Job!]!
+  
+  # Chunks
+  chunks(filter: ChunkFilter, limit: Int = 100, offset: Int = 0): [Chunk!]!
+  chunk(id: UUID!): Chunk
+  
+  # Metrics
+  metrics(
+    metricType: MetricType
+    startDate: DateTime
+    endDate: DateTime
+    limit: Int = 100
+  ): [Metric!]!
+  
+  # Brain Map
+  brainMap(jobId: UUID): BrainMap!
+  brainNode(id: UUID!): BrainNode
+  
+  # Search
+  searchChunks(query: String!, limit: Int = 50): [Chunk!]!
+}
+
+# =====================================================
+# MUTATIONS
+# =====================================================
+
+type Mutation {
+  # Documents
+  createDocument(input: CreateDocumentInput!): Document!
+  deleteDocument(id: UUID!): Boolean!
+  
+  # Pipeline
+  runPipeline(input: RunPipelineInput!): Job!
+  cancelJob(id: UUID!): Job!
+  retryJob(id: UUID!): Job!
+  
+  # Configuration
+  updateConfig(input: UpdateConfigInput!): JSON!
+  
+  # Brain Map
+  generateBrainMap(jobId: UUID!): BrainMap!
+}
+
+# =====================================================
+# SUBSCRIPTIONS
+# =====================================================
+
+type Subscription {
+  # Real-time job updates
+  jobUpdated(jobId: UUID): Job!
+  
+  # Real-time metrics
+  metricsUpdated: DashboardMetrics!
+  
+  # Real-time chunks as they're extracted
+  chunkCreated(jobId: UUID!): Chunk!
+}
+

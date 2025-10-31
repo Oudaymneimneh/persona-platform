@@ -1,0 +1,19 @@
+{
+  "embedding_model_name": "all-mpnet-base-v2",
+  "ner_model_name": "en_core_web_trf",
+  "llm_model_name": "claude-3-5-sonnet-20241022",
+  "semantic_similarity_threshold": 0.75,
+  "llm_relevance_threshold": 8.5,
+  "min_confidence_score": 0.8,
+  "chunk_size": 512,
+  "chunk_overlap": 50,
+  "context_sentences_before": 2,
+  "context_sentences_after": 2,
+  "llm_temperature": 0.2,
+  "llm_max_tokens": 1000,
+  "require_entity_match": true,
+  "min_chunk_length": 100,
+  "deduplicate": true,
+  "data_dir": "data",
+  "output_dir": "output"
+}
